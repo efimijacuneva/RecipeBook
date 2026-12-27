@@ -65,3 +65,7 @@ flutter test
 | Categories | Meals | Recipe details |
 | --- | --- | --- |
 | ![Categories screen](screenshots/categories.png) | ![Meals screen](screenshots/meals.png) | ![Recipe details screen](screenshots/recipe_details.png) |
+
+| Category search | Meal search | Instructions |
+| --- | --- | --- |
+| ![Searching categories](screenshots/category_search.png) | ![Searching meals in a category](screenshots/meal_search.png) | ![Recipe instructions](screenshots/instructions.png) |
